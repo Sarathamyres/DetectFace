@@ -22,7 +22,7 @@ A computer vision project focused on real-time face detection using Python and O
    git clone [https://github.com/Sarathamyres/DetectFace.git](https://github.com/Sarathamyres/DetectFace.git)
    cd DetectFace
 2. **Testing Detection:**
-   Open Terminal, write Python index.py, press ENTER
-   Close: Press ESC
-   View the last captured image in photo.jpg
+   - Open Terminal, write Python index.py, press ENTER
+   - Close: Press ESC
+   - View the last captured image in photo.jpg
    
